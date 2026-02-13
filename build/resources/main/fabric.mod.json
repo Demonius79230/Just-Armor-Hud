@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "armor-hud",
+	"version": "1.0.0",
+	"name": "Armor HUD",
+	"description": "Simple Armor HUD mod showing durability.",
+	"authors": [
+		"Demonius"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/armor-hud/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"com.demonius.armorhud.client.ArmorHudClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.15.10",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
